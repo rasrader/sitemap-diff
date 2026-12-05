@@ -1,0 +1,14 @@
+{
+  "name": "sitemap-diff",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Diff two sitemap.xml files and report added and removed URLs.",
+  "author": "rasrader",
+  "license": "MIT",
+  "engines": { "node": ">=22.6" },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  }
+}
